@@ -1,3 +1,9 @@
 {
-  "codes": []
+  "codes": [
+    {
+      "hash": "0a1f32a0a22f371c4d83319b2f2158bf676c20bef903ff7a97bfcf7be7e3508f",
+      "coins": 500,
+      "until": "2026-12-26"
+    }
+  ]
 }
