@@ -4,6 +4,11 @@
       "hash": "0a1f32a0a22f371c4d83319b2f2158bf676c20bef903ff7a97bfcf7be7e3508f",
       "coins": 500,
       "until": "2026-12-26"
+    },
+    {
+      "hash": "420106e5c8d3cff96804904a8fb87c037d6e3f542eaeb395ae58e9c7a25c9260",
+      "coins": 5000,
+      "until": "2027-01-06"
     }
   ]
 }
